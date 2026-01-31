@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>This Is Not a Personality Test</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main id="app">
+
+    <!-- START -->
+    <section id="start" class="screen active">
+      <h1>This is not a personality test.</h1>
+      <p>But it will judge you anyway.</p>
+      <button id="startBtn">Start (bad idea)</button>
+    </section>
+
+    <!-- QUESTION -->
+    <section id="question" class="screen">
+      <p id="qText"></p>
+      <div id="options"></div>
+    </section>
+
+    <!-- PAUSE (AD READY) -->
+    <section id="pause" class="screen">
+      <p>Hold on.<br>Capitalism needs a second.</p>
+      <button id="continueBtn">Continue</button>
+    </section>
+
+    <!-- END -->
+    <section id="end" class="screen">
+      <h2 id="endText"></h2>
+      <button id="restartBtn">Do it again</button>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
